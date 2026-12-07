@@ -1,0 +1,2 @@
+1. Vaqt va imkoniyat haqida
+Hayot — bu ortga qaytarib bo‘lmaydigan eng qimmatli ne’mat. Ko‘pincha biz ertangi kunni kutib, bugungi kunning go‘zalligini sezmay qolamiz. Aslida esa eng muhim daqiqa — hozirgi soniya. Bugun qilingan kichik bir yaxshilik, aytilgan bir og‘iz shirin so‘z ertaga katta baxtning poydevori bo‘lishi mumkin. Vaqtni shunchaki o‘tkazmang, uni mazmun bilan to‘ldiring.
