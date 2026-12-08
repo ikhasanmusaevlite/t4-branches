@@ -1,0 +1,1 @@
+Cristiano Ronaldo dos Santos Aveiro (talaffuzi: Krishtianu Ronaldu dush Santush Aveyru) — 1985-yilning 5-fevralida tugʻilgan, Al-Nassr FK futbol klubi va Portugaliya milliy futbol jamoasi uchun oʻynaydigan professional futbolchi. Futbol tarixidagi eng qimmat futbolchilardan biri. Uning Manchester United futbol klubidan Real Madrid CFga oʻtishi 83 million funt sterlingga tushgan.
